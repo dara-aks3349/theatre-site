@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /admin/
 Disallow: /cart/
 
-Sitemap: https://ВАШ_НИК.github.io/ВАШ_РЕПОЗИТОРИЙ/sitemap.xml
+Sitemap: https://dara-aks3349.github.io/theatre-site/sitemap.xml
